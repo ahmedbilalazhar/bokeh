@@ -3090,8 +3090,15 @@
   RadialGlyph: {
     __extends__: "XYGlyph",
   },
+  SupportsHitDilation: {
+    hit_dilation: 0,
+  },
   SupportsPathMarking: {
     path_markings: [],
+  },
+  SupportsStrokeHitDilation: {
+    __extends__: "SupportsHitDilation",
+    hit_dilation: 3,
   },
   TextGlyph: {},
   XYGlyph: {
@@ -3333,6 +3340,7 @@
       "Glyph",
       "LineGlyph",
       "SupportsPathMarking",
+      "SupportsStrokeHitDilation",
     ],
     x0: {
       type: "field",
@@ -3479,6 +3487,7 @@
       "LineGlyph",
       "FillGlyph",
       "HatchGlyph",
+      "SupportsHitDilation",
     ],
     x: {
       type: "field",
@@ -3493,7 +3502,6 @@
       name: "unset",
     },
     radius_dimension: "x",
-    hit_dilation: 1.0,
     line_color: {
       type: "value",
       value: "black",
@@ -3873,6 +3881,7 @@
     __extends__: [
       "Glyph",
       "LineGlyph",
+      "SupportsStrokeHitDilation",
     ],
     y: {
       type: "field",
@@ -4181,6 +4190,7 @@
       "ConnectedXYGlyph",
       "LineGlyph",
       "SupportsPathMarking",
+      "SupportsStrokeHitDilation",
     ],
     x: {
       type: "field",
@@ -4204,6 +4214,7 @@
       "LineGlyph",
       "FillGlyph",
       "HatchGlyph",
+      "SupportsHitDilation",
     ],
     x: {
       type: "field",
@@ -4213,7 +4224,6 @@
       type: "field",
       field: "y",
     },
-    hit_dilation: 1.0,
     size: {
       type: "value",
       value: 4,
@@ -4293,6 +4303,7 @@
       "Glyph",
       "LineGlyph",
       "SupportsPathMarking",
+      "SupportsStrokeHitDilation",
     ],
     xs: {
       type: "field",
@@ -4887,6 +4898,7 @@
       "Glyph",
       "LineGlyph",
       "SupportsPathMarking",
+      "SupportsStrokeHitDilation",
     ],
     x0: {
       type: "field",
@@ -4937,6 +4949,7 @@
     __extends__: [
       "XYGlyph",
       "LineGlyph",
+      "SupportsStrokeHitDilation",
     ],
     x: {
       type: "field",
@@ -5244,6 +5257,7 @@
     __extends__: [
       "Glyph",
       "LineGlyph",
+      "SupportsStrokeHitDilation",
     ],
     x: {
       type: "field",

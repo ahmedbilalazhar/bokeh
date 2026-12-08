@@ -17,6 +17,12 @@ into JSON data. On the browser side, BokehJS deserializes this JSON data and
 creates JavaScript objects based on this information. BokehJS then uses these
 JavaScript objects to render the visualization.
 
+Glyph ``hit_dilation`` adds a screen-pixel radius around point hits. Stroked
+paths share a screen-space threshold helper in ``models/glyphs/utils.ts``.
+Keep region hit tests independent of dilation. If a point hit test uses a
+spatial index, expand its candidate query by at least the final threshold
+before testing individual paths.
+
 .. image:: /_images/bokeh_bokehjs.svg
     :class: image-border
     :alt: Flowchart describing the flow of data from Python objects through JSON
